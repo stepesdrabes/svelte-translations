@@ -17,6 +17,7 @@
 	"license": "MIT",
 	"author": "Stepan Drabek <stepan.drabek03@gmail.com>",
 	"type": "module",
+	"packageManager": "pnpm@8.15.6",
 	"svelte": "./dist/index.js",
 	"types": "./dist/index.d.ts",
 	"sideEffects": [
@@ -69,7 +70,9 @@
 		"test:unit": "vitest",
 		"test:e2e": "playwright test",
 		"gen": "node dist/cli/bin.js generate",
-		"gen:check": "node dist/cli/bin.js generate --check"
+		"gen:check": "node dist/cli/bin.js generate --check",
+		"changeset": "changeset",
+		"release": "changeset publish"
 	},
 	"peerDependencies": {
 		"@sveltejs/kit": "^2.0.0",

@@ -1,3 +1,4 @@
+import { untrack } from 'svelte';
 import { writeLocaleCookie } from '../kit/cookie';
 import { DEV } from './env';
 import { FormatPool } from './format';
@@ -169,9 +170,13 @@ export class Translations {
 		}
 	};
 
-	/** Merge a server-provided snapshot into this live instance (used on client navigation). */
+	/**
+	 * Merge a server-provided snapshot into this live instance (used on client navigation).
+	 * Safe to call inside an `$effect`: the read of the instance's own `#messages` is untracked, so
+	 * the effect depends only on the snapshot you pass in — never on the state it writes.
+	 */
 	readonly hydrate = (snapshot: TranslationsSnapshot): void => {
-		const next: MessageTree = { ...this.#messages };
+		const next: MessageTree = { ...untrack(() => this.#messages) };
 		for (const [locale, namespaces] of Object.entries(snapshot.messages)) {
 			next[locale] = { ...(next[locale] ?? {}), ...namespaces };
 		}
