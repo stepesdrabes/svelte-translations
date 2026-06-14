@@ -1,0 +1,26 @@
+node_modules/
+
+# Build output
+/dist/
+/.svelte-kit/
+/build/
+/package/
+
+# Test artifacts
+/coverage/
+/test-results/
+/playwright-report/
+/.playwright/
+
+# Env / editor / OS
+.env
+.env.*
+!.env.example
+.DS_Store
+*.local
+vite.config.ts.timestamp-*
+vite.config.js.timestamp-*
+
+# Reference material copied from the original project — kept locally, never committed
+/translations/
+/usage/
