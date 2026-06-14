@@ -1,0 +1,6 @@
+{
+	"title": "Welcome 👋",
+	"greeting": "Hi {name}, welcome to the demo.",
+	"intro": "This app shows {[bold]SSR}, plurals, {[primary]Intl} formatting and safe rich text — all in Svelte 5 runes.",
+	"ssrNote": "This sentence was rendered on the server in the correct language, so there is no flash of the wrong locale."
+}

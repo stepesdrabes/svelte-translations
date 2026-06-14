@@ -1,0 +1,7 @@
+{
+	"title": "Formátovaný text",
+	"lead": "Značky se mění na opravdové Svelte komponenty, takže odkazy používají klientské směrování a nepotřebujeme {@html}.",
+	"welcome": "Vítejte ve {[bold]svelte-translations}! Přejděte na {[link={0}]stránku o nás}.",
+	"legacyNote": "Tento řádek používá starší řetězcový {[bold]renderTransformer} (vykreslený přes {@html}).",
+	"footer": "{copyrightYear[2024]} svelte-translations"
+}

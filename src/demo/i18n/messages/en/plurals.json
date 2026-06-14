@@ -1,0 +1,11 @@
+{
+	"title": "Plurals",
+	"lead": "English has two cardinal forms: one and other.",
+	"items": {
+		"=0": "No items",
+		"one": "{count} item",
+		"other": "{count} items"
+	},
+	"fewer": "Fewer",
+	"more": "More"
+}

@@ -1,0 +1,13 @@
+{
+	"title": "Množné číslo",
+	"lead": "Čeština má čtyři tvary: one (1), few (2–4), many (desetinná) a other (0, 5+).",
+	"items": {
+		"=0": "Žádné položky",
+		"one": "{count} položka",
+		"few": "{count} položky",
+		"many": "{count} položky",
+		"other": "{count} položek"
+	},
+	"fewer": "Méně",
+	"more": "Více"
+}

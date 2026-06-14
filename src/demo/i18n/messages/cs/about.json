@@ -1,0 +1,5 @@
+{
+	"title": "O knihovně",
+	"body": "svelte-translations je malá, ale plnohodnotná i18n knihovna pro Svelte 5 a SvelteKit: bezpečný stav na požadavek při SSR, množné číslo, formátování přes Intl a bezpečný formátovaný text.",
+	"routingNote": "Tato stránka je v angličtině na /about a v češtině na /cs/o-nas díky volitelnému lokalizovanému směrování."
+}

@@ -1,0 +1,13 @@
+{
+	"appName": "svelte-translations",
+	"tagline": "i18n for Svelte 5 and SvelteKit",
+	"nav": {
+		"home": "Home",
+		"plurals": "Plurals",
+		"formatting": "Formatting",
+		"richtext": "Rich text",
+		"markdown": "Markdown",
+		"about": "About"
+	},
+	"language": "Language"
+}

@@ -1,0 +1,8 @@
+{
+	"title": "Formátování přes Intl",
+	"numberLabel": "Číslo",
+	"currencyLabel": "Měna",
+	"dateLabel": "Datum",
+	"relativeLabel": "Relativní čas",
+	"inline": "Váš košík má {total, number, currency:CZK}, aktualizováno {when, relative, hour}."
+}

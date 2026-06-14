@@ -1,0 +1,5 @@
+{
+	"title": "About",
+	"body": "svelte-translations is a small but complete i18n library for Svelte 5 and SvelteKit: SSR-safe per-request state, plurals, Intl formatting and a safe rich-text system.",
+	"routingNote": "This page lives at /about in English and /cs/o-nas in Czech, via the optional localized routing."
+}

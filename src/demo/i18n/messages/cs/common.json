@@ -1,0 +1,13 @@
+{
+	"appName": "svelte-translations",
+	"tagline": "i18n pro Svelte 5 a SvelteKit",
+	"nav": {
+		"home": "Domů",
+		"plurals": "Množné číslo",
+		"formatting": "Formátování",
+		"richtext": "Formátovaný text",
+		"markdown": "Markdown",
+		"about": "O nás"
+	},
+	"language": "Jazyk"
+}

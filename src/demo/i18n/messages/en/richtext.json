@@ -1,0 +1,7 @@
+{
+	"title": "Rich text",
+	"lead": "Tags become real Svelte components, so links use client-side routing and there is no {@html}.",
+	"welcome": "Welcome to {[bold]svelte-translations}! Head over to {[link={0}]the about page}.",
+	"legacyNote": "This line uses the legacy {[bold]renderTransformer} string approach (rendered via {@html}).",
+	"footer": "{copyrightYear[2024]} svelte-translations"
+}

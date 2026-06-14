@@ -67,7 +67,9 @@
 		"format": "prettier --write .",
 		"test": "npm run test:unit -- --run",
 		"test:unit": "vitest",
-		"test:e2e": "playwright test"
+		"test:e2e": "playwright test",
+		"gen": "node dist/cli/bin.js generate",
+		"gen:check": "node dist/cli/bin.js generate --check"
 	},
 	"peerDependencies": {
 		"@sveltejs/kit": "^2.0.0",
@@ -82,7 +84,6 @@
 			"optional": true
 		}
 	},
-	"dependencies": {},
 	"devDependencies": {
 		"@changesets/cli": "^2.31.0",
 		"@eslint/js": "^10.0.1",
@@ -91,6 +92,7 @@
 		"@sveltejs/kit": "^2.65.1",
 		"@sveltejs/package": "^2.5.8",
 		"@sveltejs/vite-plugin-svelte": "^7.1.2",
+		"@types/node": "^25.9.3",
 		"eslint": "^10.5.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-svelte": "^3.19.0",
@@ -106,5 +108,8 @@
 		"typescript-eslint": "^8.61.0",
 		"vite": "^8.0.16",
 		"vitest": "^4.1.8"
+	},
+	"dependencies": {
+		"esm-env": "^1.2.2"
 	}
 }

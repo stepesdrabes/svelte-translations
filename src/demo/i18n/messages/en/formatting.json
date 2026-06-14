@@ -1,0 +1,8 @@
+{
+	"title": "Intl formatting",
+	"numberLabel": "Number",
+	"currencyLabel": "Currency",
+	"dateLabel": "Date",
+	"relativeLabel": "Relative time",
+	"inline": "Your cart is {total, number, currency:USD}, updated {when, relative, hour}."
+}

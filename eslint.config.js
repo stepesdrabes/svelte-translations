@@ -17,7 +17,16 @@ export default ts.config(
 		},
 		rules: {
 			// `interface Register {}` (typed-key augmentation target) and `Component<…, {}, ''>`.
-			'@typescript-eslint/no-empty-object-type': 'off'
+			'@typescript-eslint/no-empty-object-type': 'off',
+			'@typescript-eslint/no-unused-vars': [
+				'error',
+				{ argsIgnorePattern: '^_', varsIgnorePattern: '^_' }
+			],
+			// Hrefs/goto targets are built by the routing helper, not from SvelteKit route ids.
+			'svelte/no-navigation-without-resolve': 'off',
+			// The runtime uses plain Map as intentional NON-reactive caches (locale/messages are the
+			// only reactive state); SvelteMap would add needless reactivity.
+			'svelte/prefer-svelte-reactivity': 'off'
 		}
 	},
 	{
@@ -41,7 +50,8 @@ export default ts.config(
 			'test-results/',
 			'playwright-report/',
 			'translations/',
-			'usage/'
+			'usage/',
+			'**/$types.d.ts'
 		]
 	}
 );

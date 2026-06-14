@@ -1,0 +1,6 @@
+{
+	"title": "Vítejte 👋",
+	"greeting": "Ahoj {name}, vítej v ukázce.",
+	"intro": "Tato aplikace ukazuje {[bold]SSR}, množné číslo, formátování přes {[primary]Intl} a bezpečný formátovaný text — celé v Svelte 5 runes.",
+	"ssrNote": "Tato věta byla vykreslena na serveru ve správném jazyce, takže nedochází k probliknutí špatného jazyka."
+}
